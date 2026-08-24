@@ -1,0 +1,17 @@
+# Bỏ qua các file môi trường ảo và thư mục rác của Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Bỏ qua file chứa mật khẩu/API Key
+.env
+
+# Bỏ qua dữ liệu thô và models
+models/*.pkl
+models/*.joblib
+models/*.pt
+data/
+*.csv
+*.parquet

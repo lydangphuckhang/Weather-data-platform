@@ -1,0 +1,20 @@
+version: '3.8'
+services:
+  airflow:
+    image: apache/airflow:2.7.2-python3.10
+    container_name: local-airflow
+    environment:
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+      - AIRFLOW__CORE__EXECUTOR=SequentialExecutor
+      # Tự động tải và cài đặt các thư viện Python này vào container khi khởi động
+      - _PIP_ADDITIONAL_REQUIREMENTS=requests pandas sqlalchemy pymysql cryptography
+      # [MỚI] Khai báo cho Python biết thư mục src chứa thư viện weather_platform
+      - PYTHONPATH=/opt/airflow/src
+    volumes:
+      # Ánh xạ thư mục dags
+      - ./dags:/opt/airflow/dags
+      # [MỚI BẮT BUỘC] Ánh xạ thư mục src để Airflow thấy code logic
+      - ./src:/opt/airflow/src
+    ports:
+      - "8080:8080"
+    command: standalone
