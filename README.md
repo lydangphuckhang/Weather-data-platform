@@ -4,7 +4,6 @@
 A comprehensive Data Engineering platform designed to automate the ingestion, transformation, and visualization of weather data. This project orchestrates data pipelines using Apache Airflow, manages infrastructure via Docker, and provides an interactive dashboard for data analysis alongside predictive machine learning models.
 
 ##  Architecture
-*sơ đồ  bằng draw.io hoặc excalidraw mô tả luồng đi của dữ liệu từ API -> Ingest -> Transform -> SQL Database -> Dashboard/Model *
 - **Data Source:**  OpenWeatherMap API
 - **Orchestration:** Apache Airflow
 - **Processing:** Python (Pandas/NumPy)
