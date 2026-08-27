@@ -13,6 +13,7 @@ A comprehensive Data Engineering platform designed to automate the ingestion, tr
 - **Deployment:** Docker & Docker Compose
 
 ##  Project Structure
+```text
 weather-data-platform/
 ├── .env                    
 ├── .gitignore             
@@ -43,7 +44,7 @@ weather-data-platform/
     ├── __init__.py         
     ├── ingest.py           
     └── transform.py        
-
+```
 ##  Getting Started
 
 ### Prerequisites
